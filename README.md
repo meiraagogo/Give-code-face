@@ -39,4 +39,4 @@ The following table shows the five tests performed using the Python program and 
 Even though the code got rewritten to build the interface, the website still had all my Python calculations, conditions, and input checks under the hood. It made the whole thing a lot friendlier to use students could punch in their scores without ever touching a terminal. I ran five test cases through both the Python script and the website to make sure the results lined up. I didn’t find any differences. The AI helped me sort out the layout and colours, but I had to keep an eye on it to ensure none of those changes messed with the calculations. This app would let students check their grades, but it really should be tested more before anyone rolls it out further.
 
 
-The screenshots of the completed website are available in the screenshots folder.
+
